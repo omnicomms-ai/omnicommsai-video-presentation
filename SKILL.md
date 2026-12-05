@@ -27,6 +27,8 @@ A video assembled from a website's animated sections, filmed footage, title card
 
 For title cards, read `titles.md`: every title treatment by name (Rise, Slam, Wipe, Split, Flash, Short-Card Run, Caption After Action and the rest), with the numbers to rebuild each and the rules for the words.
 
+For named eases beyond Remotion's springs (GSAP's by name, `throw.out(3)` for a controlled overshoot, `overlap` so two parts of a move do not stop together), use the shared library in the sibling folder `omnicommsai-video-motion`: copy its `easing.mjs` into the project's `src/`. Its README has the names. The same names shape the camera moves in `omnicommsai-video-content`.
+
 The templates are generic and type-check as a set. Copy them, then fill in the scenes and the shots. Each file's header says what it does and why. The three ElevenLabs scripts take the key from `ELEVENLABS_API_KEY`, or from the env file named in `ELEVENLABS_ENV_FILE`.
 
 ## Workflow
