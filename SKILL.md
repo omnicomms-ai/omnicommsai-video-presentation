@@ -22,14 +22,14 @@ A video assembled from a website's animated sections, filmed footage, title card
 | Record a scene | `node scripts/capture.mjs <scene> <seconds> [fps=60]` |
 | Turn Apple Log footage into normal color | `node scripts/make-log-lut.mjs [exposure] [contrast] [saturation]` |
 | Clone a voice, speak a line | `node scripts/voice.mjs clone <audio>` / `say <out.mp3> "<line>"` |
-| Compose music | `node scripts/music.mjs <out.mp3> <seconds> "<description>"` |
-| Make a sound effect | `node scripts/sfx.mjs <out.mp3> <seconds> "<description>"` |
+
+**Sound effects and music are their own skill: `omnicommsai-video-sound`,** in the sibling folder. It makes them (`scripts/sound.mjs sfx|music`), measures where each one hits (`scripts/measure.mjs`), holds the descriptions that worked (`recipes.md`), and takes a reference edit apart into its pacing (`scripts/dissect.mjs`). The two scripts that used to be here moved there. Technique 7 below is the short version of what that skill says in full.
 
 For title cards, read `titles.md`: every title treatment by name (Rise, Slam, Wipe, Split, Flash, Short-Card Run, Caption After Action and the rest), with the numbers to rebuild each and the rules for the words.
 
 For named eases beyond Remotion's springs (GSAP's by name, `throw.out(3)` for a controlled overshoot, `overlap` so two parts of a move do not stop together), use the shared library in the sibling folder `omnicommsai-video-motion`: copy its `easing.mjs` into the project's `src/`. Its README has the names. The same names shape the camera moves in `omnicommsai-video-content`.
 
-The templates are generic and type-check as a set. Copy them, then fill in the scenes and the shots. Each file's header says what it does and why. The three ElevenLabs scripts take the key from `ELEVENLABS_API_KEY`, or from the env file named in `ELEVENLABS_ENV_FILE`.
+The templates are generic and type-check as a set. Copy them, then fill in the scenes and the shots. Each file's header says what it does and why. The voice script takes its ElevenLabs key from `ELEVENLABS_API_KEY`, or from the env file named in `ELEVENLABS_ENV_FILE`.
 
 ## Workflow
 

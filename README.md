@@ -14,7 +14,9 @@ Published by [OmniCommsAI](https://omnicomms.ai), free under the MIT license. It
 | `templates/remotion/` | The video project: a shot list, title cards, a camera for each scene, footage, a logo close |
 | `scripts/capture.mjs` | Records one scene, one frame at a time, with every clock under the recorder's control |
 | `scripts/make-log-lut.mjs` | Builds a lookup table that turns Apple Log footage into normal color |
-| `scripts/voice.mjs`, `music.mjs`, `sfx.mjs` | A cloned narrator voice, composed music and sound effects through ElevenLabs |
+| `scripts/voice.mjs` | A cloned narrator voice through ElevenLabs |
+
+Sound effects and music are in their own skill, [omnicommsai-video-sound](https://github.com/omnicomms-ai/omnicommsai-video-sound): making them, measuring where they hit, and matching an edit's feel.
 
 ## The idea in one picture
 
@@ -57,7 +59,7 @@ ffmpeg -version      # footage, audio measurement, posters
 
 - The video project needs Remotion and a browser for recording. Ask the person before installing anything.
 - Remotion is free for individuals and for companies of up to three people. Larger companies need a license. Tell the person this before starting.
-- The three ElevenLabs scripts need a key. They read it from `ELEVENLABS_API_KEY`, or from the env file named in `ELEVENLABS_ENV_FILE`. Never put a key in a command line, and never print it.
+- The voice script needs an ElevenLabs key. It reads it from `ELEVENLABS_API_KEY`, or from the env file named in `ELEVENLABS_ENV_FILE`. Never put a key in a command line, and never print it.
 
 ### 3. Follow the workflow in `SKILL.md`, in order
 
