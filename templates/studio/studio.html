@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased js">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Studio: one scene from the site, alone, on a 1920 x 1080 stage.
+
+      What: opens a single animated section (the falling tile, the campaign
+            builder, ...) by name, with nothing else from its page round it.
+            Open /studio.html to list the scenes, /studio.html?scene=<name>
+            to watch one play, and add &capture to have its clock driven from
+            outside, one frame at a time, by the video's capture
+            script.
+      Why:  the video is cut from these scenes. Recording the real
+            component, frame by frame, gives a clip that is the site's own
+            picture, with no second copy of the scene to keep in step.
+
+      This file is for the dev server only (npm run dev). It is not one of
+      the build's inputs, so it is never part of the published site.
+    -->
+    <meta name="viewport" content="width=1920" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Studio · the brand</title>
+    <link rel="stylesheet" href="/assets/css/theme.css?v=2" />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/hecativas-bold.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/hecativas-regular.woff2" crossorigin />
+  </head>
+  <body class="leading-[1.6] m-0 antialiased" style="font-family: Outfit, -apple-system, sans-serif;">
+    <div id="root"></div>
+    <script type="module" src="/src/studio/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+/*
+ * studio.css — how a scene is changed for a video's wide frame.
+ *
+ * Only what has to differ from the site goes here, under the scene's name
+ * (data-scene on the studio's wrapper). The site's own styles are untouched,
+ * and nothing in this file is loaded by the site: only /studio.html loads it.
+ *
+ * Every selector names the wrapper twice over, class AND attribute
+ * (.studio-scene[data-scene="name"] ...), so it outranks the site's own rule
+ * for the same element whichever stylesheet happens to load last.
+ */
+
+/* Every scene: a wrapper the site puts round an animation (a "stage", a
+   "band") takes no room of its own here, so what is measured is the
+   animation, and it sits dead center. Change the class to the site's. */
+.studio-scene .band-stage { margin: 0 auto; padding: 0; }
+
+/* A scene's own treatment. Typical changes:
+
+   - hide the words the site sets beside the animation (they become a title
+     card in the video);
+   - turn a two-column layout into one column, so the animation is centered;
+   - remove a card's background, border and rounding, so the scene fills the
+     frame and not a box inside it;
+   - enlarge a layer that is clipped to the site's card, so its edge falls
+     outside the frame;
+   - replace a part that does not read at video speed with something simpler
+     driven by the same progress variable.
+
+.studio-scene[data-scene="your-scene"] .copy { display: none; }
+.studio-scene[data-scene="your-scene"] .panel { grid-template-columns: minmax(0, 1fr); background: none; border-radius: 0; }
+*/
