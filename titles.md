@@ -9,9 +9,9 @@ Frame counts assume 60 frames a second. Sizes are for a 1920 x 1080 frame.
 Name the edit, give the words, and say which words take the accent:
 
 ```
-Slam: "Until now." accent 2
-Short-Card Run: "Today your information is trapped" / "in scattered documents and messages."
-Caption After Action on the hero scene: "We are not married to a model" accent 2, at 2.5 s
+Slam: "No more." accent 2
+Short-Card Run: "Every tool you already use" / "now works as one."
+Caption After Action on the hero scene: "One place for everything" accent 1, at 2.5 s
 ```
 
 ## The five ways a card arrives
@@ -47,9 +47,9 @@ Each strip is one card read left to right: four moments of the same frame. Times
 ```
    0.00 s             0.07 s             0.14 s             0.35 s
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
-│ U N T I      │   │              │   │ ╲            │   │              │
-│              │   │  UNTIL NOW.  │   │   Until now. │   │  Until now.  │
-│ L   N O      │   │              │   │            ╱ │   │              │
+│ N O   M      │   │              │   │ ╲            │   │              │
+│              │   │   NO MORE.   │   │    No more.  │   │   No more.   │
+│ O R E .      │   │              │   │            ╱ │   │              │
 │              │   │              │   │              │   │              │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  2.8 times size,    shrinking fast     lands; the frame   shake has died
@@ -63,8 +63,8 @@ Each strip is one card read left to right: four moments of the same frame. Times
    0.00 s             0.14 s             0.28 s             0.42 s
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
 │              │   │              │   │              │   │              │
-│ ▌            │   │ Any m▌       │   │ Any model,▌  │   │ Any model,   │
-│              │   │              │   │              │   │ ▒any app▒    │
+│ ▌            │   │ Set u▌       │   │ Set up once▌ │   │ Set up once, │
+│              │   │              │   │              │   │ ▒runs daily▒ │
 │              │   │              │   │              │   │              │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  bar fades in at    bar rides the      nearly across;     bar gone; whole
@@ -77,9 +77,9 @@ Each strip is one card read left to right: four moments of the same frame. Times
    0.00 s             0.15 s             0.30 s             0.45 s
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
 │              │   │              │   │              │   │              │
-│░░░         → │   │  ░Tokens░ →  │   │ Tokens are   │   │ Tokens are   │
-│ ←        ▒▒▒ │   │  ← ▒Your▒    │   │   expensive. │   │  expensive.  │
-│              │   │              │   │ ▒Your own▒   │   │▒Your own is▒ │
+│░░░         → │   │  ░Setup░ →   │   │ Setup is     │   │ Setup is     │
+│ ←        ▒▒▒ │   │  ← ▒This▒    │   │   hard.      │   │   hard.      │
+│              │   │              │   │ ▒This is▒    │   │▒This is not.▒│
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  plain half 520 px  both travelling,   almost met        settled on two
  left, accent half  fading in                            lines, accent
@@ -92,8 +92,8 @@ Each strip is one card read left to right: four moments of the same frame. Times
    0.00 s             0.17 s             0.33 s             0.50 s
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
 │              │   │              │   │              │   │              │
-│    A S K     │   │   O N C E    │   │   ▒D O N E▒  │   │  Ask once.   │
-│              │   │              │   │              │   │   ▒Done.▒    │
+│   P L A N    │   │   S H I P    │   │  ▒R E S T▒   │   │ Plan. Ship.  │
+│              │   │              │   │              │   │   ▒Rest.▒    │
 │              │   │              │   │              │   │              │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  word 1 alone at    word 2 replaces    word 3            full line pops in
@@ -106,8 +106,8 @@ Each strip is one card read left to right: four moments of the same frame. Times
    card 1 (Wipe)       card 2 (Split)      card 3 (Slam)
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
 │              │   │              │   │              │
-│ Any external │ ⇒ │ can fire     │ ⇒ │ ▒into ours.▒ │
-│ system       │   │ ▒a signal▒   │   │              │
+│ Every tool   │ ⇒ │ you already  │ ⇒ │ ▒now works▒  │
+│              │   │ ▒use▒        │   │ ▒as one.▒    │
 │              │   │              │   │              │
 └──────────────┘   └──────────────┘   └──────────────┘
    about 1.2 s         about 1.2 s         about 1.2 s
@@ -122,8 +122,8 @@ Each strip is one card read left to right: four moments of the same frame. Times
 │ ┌──────────┐ │   │ ┌──────────┐ │   │  ┌────────┐  │   │  ┌────────┐  │
 │ │  scene   │ │   │ │  scene   │ │   │  │ scene  │↑ │   │  │ scene  │  │
 │ │  full    │ │   │ │  (hit)   │ │   │  └────────┘  │   │  └────────┘  │
-│ └──────────┘ │   │ └──────────┘ │   │   ░░░░░░ ↑   │   │ We are not   │
-│              │   │              │   │              │   │ ▒married▒ …  │
+│ └──────────┘ │   │ └──────────┘ │   │   ░░░░░░ ↑   │   │ One place for│
+│              │   │              │   │              │   │ ▒everything▒ │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  nothing said        the action has     scene shrinks 30%  line is up (a Rise),
                      happened           and lifts 120 px   70 px above the edge
@@ -134,9 +134,9 @@ Each strip is one card read left to right: four moments of the same frame. Times
 ```
    0.00 s             0.30 s             0.60 s             1.00 s
 ┌──────────────┐   ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
-│ O m n i C o  │   │              │   │              │   │              │
-│              │   │ OmniCommsAI  │   │ OmniCommsAI  │   │ OmniCommsAI  │
-│ m m s A I    │   │              │   │    ░░░░░░    │   │ omnicomms.ai │
+│ Y O U R  L   │   │              │   │              │   │              │
+│              │   │  Your Logo   │   │  Your Logo   │   │  Your Logo   │
+│ O G O        │   │              │   │    ░░░░░░    │   │ yoursite.com │
 │              │   │              │   │      ↑       │   │              │
 └──────────────┘   └──────────────┘   └──────────────┘   └──────────────┘
  white logo at      landed at 100%;    the line under    line in; the logo
@@ -145,7 +145,7 @@ Each strip is one card read left to right: four moments of the same frame. Times
 
 **When to use which**
 
-- **Slam** for short, heavy lines: a number, a turn ("Until now."), a product name. Pair it with an impact sound.
+- **Slam** for short, heavy lines: a number, a turn ("No more."), a product name. Pair it with an impact sound.
 - **Split** for a line that is a contrast or has a punch word at the end.
 - **Wipe** and **Rise** for lines that must be read whole. Use these for anything long.
 - **Flash** only for short lines of short words. On a long line the full sentence is on screen too briefly to read; it was replaced on two long cards for exactly that reason.
@@ -163,7 +163,7 @@ Each strip is one card read left to right: four moments of the same frame. Times
 | Name | Rule | Why |
 |---|---|---|
 | **Five-Word Rule** | No card carries more than five words. | A longer line cannot be read at a video's pace. |
-| **Short-Card Run** | A longer line becomes cards in a row, split where a speaker would pause. Each is up about 1.2 s. | It keeps the Five-Word Rule without losing the sentence. Example: "Any external system" / "can fire a signal" / "into ours." |
+| **Short-Card Run** | A longer line becomes cards in a row, split where a speaker would pause. Each is up about 1.2 s. | It keeps the Five-Word Rule without losing the sentence. Example: "Every tool" / "you already use" / "now works as one." |
 | **Neighbor Variety** | Two cards in a row never arrive the same way. | One movement repeated reads as a template. |
 | **Reading Floor** | No card is on screen for less than about 1.05 s, whatever the video's pace. A line that went by too fast gets about three times that. | Speeding a video up shortens its cards past the point where they can be read. |
 | **Accent Tail** | The accent color goes on the LAST words of the line, counted from the end: the words that carry the point. | It matches a site's own headline style. |
