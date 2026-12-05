@@ -1,6 +1,6 @@
 # Title Edits: A Named Catalog
 
-Every title treatment used in the launch video, by name, with the numbers needed to rebuild it and the feedback that shaped it. A request such as "use Slam for the first card and a Short-Card Run for the long line" should be reproducible from this file alone. Working code for all of it is in `templates/remotion/Title.tsx`, `SceneClip.tsx` and `Logo.tsx`.
+Every title treatment, by name, with the numbers needed to rebuild it and the reason for each rule. A request such as "use Slam for the first card and a Short-Card Run for the long line" should be reproducible from this file alone. Working code for all of it is in `templates/remotion/Title.tsx`, `SceneClip.tsx` and `Logo.tsx`.
 
 Frame counts assume 60 frames a second. Sizes are for a 1920 x 1080 frame.
 
@@ -160,14 +160,14 @@ Each strip is one card read left to right: four moments of the same frame. Times
 
 ## Rules for the words
 
-| Name | Rule | Where it came from |
+| Name | Rule | Why |
 |---|---|---|
-| **Five-Word Rule** | No card carries more than five words. | "Any title text with more than 5 words needs to be broken up into a sequence. It's hard to read." |
-| **Short-Card Run** | A longer line becomes cards in a row, split where a speaker would pause. Each is up about 1.2 s. | Same feedback. Example: "Any external system" / "can fire a signal" / "into ours." |
-| **Neighbor Variety** | Two cards in a row never arrive the same way. | "I want more dynamic title sequence variations." |
-| **Reading Floor** | No card is on screen for less than about 1.05 s, whatever the video's pace. A line the owner says went by too fast gets about three times that. | Titles "disappearing too fast" after the video was sped up. |
-| **Accent Tail** | The accent color goes on the LAST words of the line, counted from the end: the words that carry the point. | The site's own headline style. |
-| **Accent Contrast** | The accent must stand clear of the background. On a dark purple ground, use warm orange into gold (`#ff8a4c` to `#ffc56e`), not a gradient that ends in purple. | "I don't like that gradient color on top of purple. The colors are clashing." |
+| **Five-Word Rule** | No card carries more than five words. | A longer line cannot be read at a video's pace. |
+| **Short-Card Run** | A longer line becomes cards in a row, split where a speaker would pause. Each is up about 1.2 s. | It keeps the Five-Word Rule without losing the sentence. Example: "Any external system" / "can fire a signal" / "into ours." |
+| **Neighbor Variety** | Two cards in a row never arrive the same way. | One movement repeated reads as a template. |
+| **Reading Floor** | No card is on screen for less than about 1.05 s, whatever the video's pace. A line that went by too fast gets about three times that. | Speeding a video up shortens its cards past the point where they can be read. |
+| **Accent Tail** | The accent color goes on the LAST words of the line, counted from the end: the words that carry the point. | It matches a site's own headline style. |
+| **Accent Contrast** | The accent must stand clear of the background. On a dark purple ground, use warm orange into gold (`#ff8a4c` to `#ffc56e`), not a gradient that ends in purple. | A gradient that ends in the background's own hue clashes with it and disappears. |
 | **Size By Length** | Fewer words, bigger type. | Roughly: 2 words 170 to 190 px; 3 words 140 to 150; 4 words 112 to 130; 5 long words 96 to 108. Maximum line width 1620 px, centered, line height 1.08. |
 | **Heading Face** | The brand's heading typeface, bold. White on dark. | Matches the site. |
 
@@ -175,18 +175,18 @@ Each strip is one card read left to right: four moments of the same frame. Times
 
 | Name | What the viewer sees | Numbers | Status |
 |---|---|---|---|
-| **Caption After Action** | The scene plays with nothing said. Then it steps back and up, and the line rises in underneath. | At the chosen second, a spring (damping 200, 0.6 s) shrinks the scene by 30% and lifts it 120 px. The line is a Rise, 92 px, 70 px above the bottom edge. A full-frame scene has its edges feathered so no rectangle shows when it steps back. | In use, for the hero moment. "I would show the slam animation first then display the text." |
-| **Floating Heading** | One line inside the top of a scene's card, held while the scene plays | 20 px inside the card's top, one line, never wrapping, sized to fit (at most 64 px), dark type with the accent on the last words. In from 34 px above at 0.2 s on a spring; fades out 0.7 to 0.3 s before the scene leaves. The scene is NOT resized or moved for it. | Built, switched off. The owner asked for it, then removed it after seeing it. Keep it available; do not turn it on unasked. |
+| **Caption After Action** | The scene plays with nothing said. Then it steps back and up, and the line rises in underneath. | At the chosen second, a spring (damping 200, 0.6 s) shrinks the scene by 30% and lifts it 120 px. The line is a Rise, 92 px, 70 px above the bottom edge. A full-frame scene has its edges feathered so no rectangle shows when it steps back. | In use, for the hero moment: the action is shown first, then the words. |
+| **Floating Heading** | One line inside the top of a scene's card, held while the scene plays | 20 px inside the card's top, one line, never wrapping, sized to fit (at most 64 px), dark type with the accent on the last words. In from 34 px above at 0.2 s on a spring; fades out 0.7 to 0.3 s before the scene leaves. The scene is NOT resized or moved for it. | Built, switched off by default: over a busy scene it competes with the animation. Keep it available; do not turn it on unasked. |
 | **Logo Close** | The logo lands in the middle, then one line appears under it | Logo 1180 px wide, made white by a filter, scales from 190% to 100% on a spring (damping 16, stiffness 180, mass 0.8) and drifts to 105%. The line under it, 44 px, rises 24 px and fades in between 0.6 and 1.0 s. Real time, not sped up. | In use, as the last shot. |
 
 ## Sound that belongs to a title
 
 | Name | Rule |
 |---|---|
-| **Slam Boom** | Every Slam and the Logo Close get a soft, deep boom with a long airy tail, starting 0.1 s into the card, at about 55% volume. Not a dry thump: that was rejected. |
+| **Slam Boom** | Every Slam and the Logo Close get a soft, deep boom with a long airy tail, starting 0.1 s into the card, at about 55% volume. Not a dry thump: an impact with no room in it sounds cheap. |
 | **Scene Swoosh** | Every scene that arrives as a card gets a soft airy swoosh on its first frame, at about 60% volume. |
 
 ## Two mistakes not to repeat
 
-- **A heading that shrinks the scene.** A first version made room for a heading by scaling the scene down and setting the heading above the card in two lines of white. The owner: "I did not want you to resize what was there already." A heading goes inside the card or it does not go in.
-- **Speeding titles with the video.** When the whole video was doubled in speed, the titles were excluded: "Not the text titles. The actual animations."
+- **A heading that shrinks the scene.** A first version made room for a heading by scaling the scene down and setting the heading above the card in two lines of white. An approved scene is never resized or moved to fit something new. A heading goes inside the card or it does not go in.
+- **Speeding titles with the video.** When a whole video is sped up, only the animations go faster. The title cards keep their time on screen, because a line still has to be read.
